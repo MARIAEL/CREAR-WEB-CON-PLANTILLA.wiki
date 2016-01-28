@@ -8,4 +8,13 @@ Cuando termine escribimos ```ls``` y comprobamos que ya tiene contenido.
 Arrancamos el servidor ```grunt serve```  
 
 #3.- Sublime Text  
-Arrastramos a Sublime Text la carpeta ```app``` de la carpeta Corlate
+Arrastramos a Sublime Text la carpeta ```app``` de Corlate (que hemos creado y Yeoman ha creado la estructura).  
+También arrastramos la plantilla Corlate  
+
+#4.- Abrir y revisar la estructura de los index.html de ambas carpetas.  
+Revisamos la estructura del **header** y del **footer** de ambos archivos.  
+Hemos de copiar del archivo **index.html** de la plantilla el **header** y lo pegamos en el **index.html** de nuestra web.  
+Hacemos lo mismo con el **footer**  
+
+#5.- Copiar links y archivos de css de la plantilla a nuestra web.  
+
