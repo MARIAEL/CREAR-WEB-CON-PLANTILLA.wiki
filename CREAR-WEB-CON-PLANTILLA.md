@@ -20,4 +20,7 @@ Hacemos lo mismo con el **footer**
 #5.- Copiar links y archivos de css de la plantilla a nuestra web.  
 Hemos de copiar los links del css de la plantilla a nuestra web, pegándolos en nuestro index, detrás de  
  ```<!-- build:css(.tmp) styles/main.css -->```  
+Quedarán así:  
+
+![](http://grabilla.com/0611e-14e2a806-0f50-4d04-b884-26fe9fdffe10.png)
 
