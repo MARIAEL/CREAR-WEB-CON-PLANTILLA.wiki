@@ -42,5 +42,17 @@ Las **imágenes** las copiamos y pegamos de un sitio al otro
 La carpeta **fonts** la copiamos entera y la pegamos en la nuestra  
 
 ![](http://grabilla.com/0611e-7715bce2-f985-41b2-be4e-86ca17712e8c.png)
-  
+
+Haremos lo mismo con el contenido de la carpeta **css** que lo pasaremos a la nuestra de **styles**  
+
+![](http://grabilla.com/0611e-ce227581-72de-4a00-b4bb-373960f129cf.png)
+
+Ahora debemos redireccionarlo cambiando donde ponía **css** --> ponemos **styles**  
+
+![](http://grabilla.com/0611e-f5a1b471-56d3-40d8-9e4c-256e2f10156f.png)
+
+Y donde ponía **js** poner **scripts**  
+
+![](http://grabilla.com/0611e-dfd6fc44-3f0b-4858-9044-2c306b53a28d.png)
+
 
