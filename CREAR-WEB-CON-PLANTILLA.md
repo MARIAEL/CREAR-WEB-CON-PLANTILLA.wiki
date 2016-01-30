@@ -32,7 +32,7 @@ Quedarán así:
 
 Ahora copiamos los **archivos** de dentro del **js** de la plantilla y lo pegamos en la carpeta **scripts** de nuestra web.  
 
-![](http://grabilla.com/0611e-c2ae8188-8710-4613-9507-7276cc3783f7.png)  
+![](http://grabilla.com/0611e-c2ae8188-8710-4613-9507-7276cc3783f7.png)![](http://grabilla.com/0611e-2fa1ebfd-ba30-450c-baba-132fe5c28627.png)  
+  
 
-![](http://grabilla.com/0611e-2fa1ebfd-ba30-450c-baba-132fe5c28627.png)  
 
