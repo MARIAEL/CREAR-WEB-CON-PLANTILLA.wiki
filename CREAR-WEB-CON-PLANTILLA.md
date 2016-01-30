@@ -32,7 +32,15 @@ Quedarán así:
 
 Ahora copiamos los **archivos** de dentro del **js** de la plantilla y lo pegamos en la carpeta **scripts** de nuestra web.  
 
-![](http://grabilla.com/0611e-c2ae8188-8710-4613-9507-7276cc3783f7.png)![](http://grabilla.com/0611e-2fa1ebfd-ba30-450c-baba-132fe5c28627.png)  
-  
+![](http://grabilla.com/0611e-bc07f941-2b5e-4918-8e50-e3dd1c9037cf.png)
 
+Las **imágenes** las copiamos y pegamos de un sitio al otro  
+
+![](http://grabilla.com/0611e-7923346a-eac0-49f5-b6ec-a1838959b7ca.png) 
+
+
+La carpeta **fonts** la copiamos entera y la pegamos en la nuestra  
+
+![](http://grabilla.com/0611e-7715bce2-f985-41b2-be4e-86ca17712e8c.png)
+  
 
