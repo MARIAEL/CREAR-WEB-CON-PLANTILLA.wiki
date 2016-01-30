@@ -1,5 +1,6 @@
 #1.- Crear carpeta nueva.  
 Ir a EQUIPO->C:\Bitnami\meanstack-3.2.1.-0\apps y crear una nueva carpeta (pe. corlate)  
+También la podemos crear desde el terminal con el comando ```mkdir``` seguido del nombre de la carpeta. (hemos de estar dentro de ```apps```    
 
 #2.- Yo angular  
 Ir al terminal de Bitnami y situarnos en la carpeta que hemos creado (cd apps / cd corlate) entonces escribimos: 
@@ -8,7 +9,7 @@ Cuando termine escribimos ```ls``` y comprobamos que ya tiene contenido.
 Arrancamos el servidor ```grunt serve```  
 
 #3.- Sublime Text  
-Arrastramos a Sublime Text la carpeta ```app``` de Corlate (que hemos creado y Yeoman ha creado la estructura).  
+Arrastramos a Sublime Text la carpeta ```app``` de Corlate (que nosotros hemos creado y Yeoman ha generado la estructura).  
 También arrastramos la plantilla Corlate  
 
 #4.- Abrir y revisar la estructura de los index.html de ambas carpetas.  
@@ -17,4 +18,6 @@ Hemos de copiar del archivo **index.html** de la plantilla el **header** y lo pe
 Hacemos lo mismo con el **footer**  
 
 #5.- Copiar links y archivos de css de la plantilla a nuestra web.  
+Hemos de copiar los links del css de la plantilla a nuestra web, pegándolos en nuestro index, detrás de  
+ ```<!-- build:css(.tmp) styles/main.css -->```  
 
