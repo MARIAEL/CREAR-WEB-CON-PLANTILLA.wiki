@@ -1,6 +1,6 @@
 #1.- Crear carpeta nueva.  
 Ir a EQUIPO->C:\Bitnami\meanstack-3.2.1.-0\apps y crear una nueva carpeta (pe. corlate)  
-También la podemos crear desde el terminal con el comando ```mkdir``` seguido del nombre de la carpeta. (hemos de estar dentro de ```apps```    
+También la podemos crear desde el terminal con el comando ```mkdir``` seguido del nombre de la carpeta. (Hemos de estar dentro de ```apps```    
 
 #2.- Yo angular  
 Ir al terminal de Bitnami y situarnos en la carpeta que hemos creado (cd apps / cd corlate) entonces escribimos: 
@@ -80,7 +80,7 @@ Iremos copiando los respectivos contenidos de las plantillas a las nuevas carpet
 #7.- Github desktop  
 
 Arrastramos la nueva carpeta con su contenido desde ```Bitnami/meanstack-3.2.1-0/apps/corlate``` hasta github desktop (Si la primera vez no lo permite intentarlo una segunda vez)  
-Ponemos un comentario relativo a la acción realizada y ```publish```.  
+Ponemos un comentario relativo a la acción realizada y **publish**.  
 
 Cada vez que realicemos un cambio significativo es conveniente poner un comentario y pulsar **commit to master**.  
 
