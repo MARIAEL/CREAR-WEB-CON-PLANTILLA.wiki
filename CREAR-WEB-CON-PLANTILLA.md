@@ -55,4 +55,33 @@ Y donde ponía **js** poner **scripts**
 
 ![](http://grabilla.com/0611e-dfd6fc44-3f0b-4858-9044-2c306b53a28d.png)
 
+Después de este proceso REINICIAR EL SERVIDOR  
+
+```Ctrl C``` y ```grunt serve```  
+
+#5.- Copiar contenidos  
+
+Vamos a **index.html** de la plantilla corlate y copiamos el contenido que haya entre el **header** y el **footer.  
+Lo pegamos en **main.html** también entre el **header ** y el **footer**.  
+
+Lo siguiente será traducir el menú del navegador y modificar los ```href``` de la ```navbar```  
+
+![](http://grabilla.com/0611e-1b55e159-19da-4ac5-90f8-a11b120ba037.png)
+
+
+Ahora pegamos el contenido de **About us** (de la plantilla) a nuestro **Nosotros**  
+
+#6.- Crear las nuevas páginas necesarias.  
+
+Crearemos las páginas que nos faltan para tener las mismas que las de la plantilla.  
+Para ello ejecutamos en la terminal de Bitnami ```yo angular:route servicios```(pe.)  
+Iremos copiando los respectivos contenidos de las plantillas a las nuevas carpetas.  
+
+#7.- Github desktop  
+
+Arrastramos la nueva carpeta con su contenido desde ```Bitnami/meanstack-3.2.1-0/apps/corlate``` hasta github desktop (Si la primera vez no lo permite intentarlo una segunda vez)  
+Ponemos un comentario relativo a la acción realizada y ```publish```.  
+
+Cada vez que realicemos un cambio significativo es conveniente poner un comentario y pulsar **commit to master**.  
+
 
